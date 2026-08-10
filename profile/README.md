@@ -2,9 +2,7 @@
 
 **Biological Systems Dynamics**
 
-Research in mathematical biology, epidemiology, and public health.
-
-We develop mathematical and computational models to study biological systems and infectious diseases.
+We are a transdisciplinary team of scientists and public health professionals who develop mathematical and computational models to study biological systems and infectious diseases.
 
 ## Projects
 
